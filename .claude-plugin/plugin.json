@@ -1,6 +1,6 @@
 {
   "name": "getadaai",
-  "displayName": "ADA AI",
+  "displayName": "ADA AI Agency",
   "version": "1.0.1",
   "description": "Hand a goal to a team of ADA AI specialists from Claude, follow the work and bring the finished report back.",
   "author": { "name": "ADA Creative Co.", "url": "https://getadaai.com" },
