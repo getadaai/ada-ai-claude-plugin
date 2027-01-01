@@ -10,7 +10,7 @@ Give a goal to a team of AI specialists without leaving Claude. ADA AI plans the
 
 ## Setup
 
-1. Install the plugin. In Claude Code: `/plugin install ada-ai --marketplace getadaai/ada-ai-claude-plugin`
+1. Install the plugin. In Claude Code: `/plugin install getadaai --marketplace getadaai/ada-ai-claude-plugin`
 2. Sign in to your ADA AI account when Claude asks, and choose what Claude may do. You can create a free account at https://getadaai.com.
 3. Ask for a team task or a specialist.
 

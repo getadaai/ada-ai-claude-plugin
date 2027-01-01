@@ -4,7 +4,7 @@
   "owner": { "name": "ADA Creative Co.", "url": "https://getadaai.com" },
   "plugins": [
     {
-      "name": "ada-ai",
+      "name": "getadaai",
       "source": "./",
       "description": "Hand a goal to a team of ADA AI specialists from Claude, follow the work and bring the finished report back."
     }
