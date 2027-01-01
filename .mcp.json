@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ada-ai": {
+      "type": "http",
+      "url": "https://api.getadaai.com/api/v1/mcp"
+    }
+  }
+}

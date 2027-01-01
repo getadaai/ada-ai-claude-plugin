@@ -1,0 +1,13 @@
+{
+  "name": "ada-ai",
+  "version": "1.0.0",
+  "description": "Hand a goal to a team of ADA AI specialists from Claude, follow the work and bring the finished report back.",
+  "author": { "name": "ADA Creative Co.", "url": "https://getadaai.com" },
+  "license": "MIT",
+  "homepage": "https://getadaai.com",
+  "icon": "./logo.png",
+  "documentationUrl": "https://getadaai.com/developers/mcp",
+  "privacyPolicyUrl": "https://getadaai.com/privacy",
+  "termsOfServiceUrl": "https://getadaai.com/terms",
+  "keywords": ["agents", "research", "reports", "marketing", "business"]
+}

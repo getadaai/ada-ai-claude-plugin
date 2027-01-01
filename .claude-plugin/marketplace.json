@@ -1,0 +1,12 @@
+{
+  "name": "getadaai",
+  "description": "The official ADA AI plugin for Claude.",
+  "owner": { "name": "ADA Creative Co.", "url": "https://getadaai.com" },
+  "plugins": [
+    {
+      "name": "ada-ai",
+      "source": "./",
+      "description": "Hand a goal to a team of ADA AI specialists from Claude, follow the work and bring the finished report back."
+    }
+  ]
+}
