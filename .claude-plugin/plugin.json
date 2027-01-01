@@ -6,6 +6,8 @@
   "author": { "name": "ADA Creative Co.", "url": "https://getadaai.com" },
   "license": "MIT",
   "homepage": "https://getadaai.com",
+  "repository": "https://github.com/getadaai/ada-ai-claude-plugin",
+  "supportUrl": "https://github.com/getadaai/ada-ai-claude-plugin/issues",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://getadaai.com/developers/mcp",
   "privacyPolicyUrl": "https://getadaai.com/privacy",
